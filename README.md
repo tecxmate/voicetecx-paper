@@ -1,7 +1,7 @@
 # Scoring script and per-clip outputs for the VoiceTecx-zh-TW paper
 
 This repository accompanies the article "VoiceTecx: Fine-Tuning MediaTek Breeze-ASR-25 to Punctuate Taiwan Mandarin with
-a Decoder-Only LoRA" (Hoang-Phuong Doan, TECXMATE Company Limited). It holds the scoring script, the lists of the public
+a Decoder-Only LoRA" (Hoang-Phuong Doan, TECXMATE Company Limited; preprint, https://doi.org/10.5281/zenodo.25640076). It holds the scoring script, the lists of the public
 test clips with their references, and the output of every system on every clip of those sets, so that the error rates,
 punctuation scores and paired tests that the article reports on public speech can be recomputed.
 
@@ -127,12 +127,17 @@ repository is released under the Apache License 2.0 (see `LICENSE`).
 ## How to cite
 
 ```
-@article{doan2026voicetecx,
-  author  = {Doan, Hoang-Phuong},
-  title   = {{VoiceTecx}: Fine-Tuning {MediaTek} {Breeze-ASR-25} to Punctuate {Taiwan} {Mandarin} with a Decoder-Only {LoRA}},
-  year    = {2026},
-  doi     = {DOI-TO-BE-ADDED}
+@misc{doan2026voicetecx,
+  author       = {Doan, Hoang-Phuong},
+  title        = {{VoiceTecx}: Fine-Tuning {MediaTek} {Breeze-ASR-25} to Punctuate {Taiwan} {Mandarin} with a Decoder-Only {LoRA}},
+  year         = {2026},
+  publisher    = {Zenodo},
+  howpublished = {Preprint},
+  doi          = {10.5281/zenodo.25640076},
+  url          = {https://doi.org/10.5281/zenodo.25640076}
 }
 ```
+
+The article: https://doi.org/10.5281/zenodo.25640076
 
 Questions: research@tecxmate.com
